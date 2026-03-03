@@ -6,7 +6,7 @@ Accepted
 
 ## Context
 
-NyaySarathi needs national-scale elasticity, low idle cost, and strong managed-service security controls with a small platform team.
+GrievanceFlow needs national-scale elasticity, low idle cost, and strong managed-service security controls with a small platform team.
 
 ## Decision
 

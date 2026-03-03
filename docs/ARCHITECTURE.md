@@ -1,12 +1,12 @@
-# NyaySarathi Architecture
+# GrievanceFlow Architecture
 
-This document provides system architecture views for NyaySarathi using context, container, component, and runtime sequence perspectives.
+This document provides system architecture views for GrievanceFlow using context, container, component, and runtime sequence perspectives.
 
 ## 1) Context View
 
 ```mermaid
 flowchart LR
-  citizen[Citizen] --> nyay[NyaySarathi Platform]
+  citizen[Citizen] --> nyay[GrievanceFlow Platform]
   gro[GRO Officer] --> nyay
   admin[Nodal Administrator] --> nyay
   nyay --> cpgrams[CPGRAMS or State Portal]

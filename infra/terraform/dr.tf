@@ -1,7 +1,7 @@
 resource "aws_kms_key" "platform_dr" {
   provider                = aws.dr
   count                   = var.dr_enabled ? 1 : 0
-  description             = "DR region KMS key for NyaySarathi"
+  description             = "DR region KMS key for GrievanceFlow"
   deletion_window_in_days = var.kms_deletion_window_days
   enable_key_rotation     = true
 }

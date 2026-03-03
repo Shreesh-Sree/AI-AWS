@@ -34,7 +34,7 @@ function App() {
 
   return (
     <main className="layout">
-      <h1>NyaySarathi Operations Console</h1>
+      <h1>GrievanceFlow Operations Console</h1>
 
       <section className="grid">
         <Metric label="Open Queue" value={queue.length} />

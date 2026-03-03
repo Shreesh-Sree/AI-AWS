@@ -7,7 +7,7 @@ $ErrorActionPreference = "Stop"
 Write-Host "Running preflight checks..."
 ./scripts/preflight-check.ps1
 
-Write-Host "Deploying NyaySarathi in hackathon mode..."
+Write-Host "Deploying GrievanceFlow in hackathon mode..."
 Push-Location "infra/terraform"
 try {
   terraform init

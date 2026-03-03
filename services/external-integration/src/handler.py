@@ -75,7 +75,7 @@ def _fallback_export(bucket: str, records: List[Dict[str, Any]]) -> str:
             }
         )
 
-    key = f"portal-fallback/nyaysarathi-export-{int(time.time())}.csv"
+    key = f"portal-fallback/grievanceflow-export-{int(time.time())}.csv"
     s3.put_object(
         Bucket=bucket,
         Key=key,

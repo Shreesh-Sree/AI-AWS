@@ -5,7 +5,7 @@ param(
 
 $ErrorActionPreference = "Stop"
 
-Write-Host "Starting NyaySarathi full deployment for environment: $Environment"
+Write-Host "Starting GrievanceFlow full deployment for environment: $Environment"
 
 ./scripts/preflight-check.ps1
 

@@ -4,7 +4,7 @@ param(
 
 $ErrorActionPreference = "Stop"
 
-Write-Host "Destroying NyaySarathi hackathon stack..."
+Write-Host "Destroying GrievanceFlow hackathon stack..."
 Push-Location "infra/terraform"
 try {
   terraform init

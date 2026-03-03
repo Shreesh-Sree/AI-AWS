@@ -10,7 +10,7 @@ locals {
   jwt_enabled           = var.admin_jwt_issuer != "" && length(var.admin_jwt_audience) > 0
   otel_env = var.otel_enabled ? {
     AWS_LAMBDA_EXEC_WRAPPER = "/opt/otel-handler"
-    OTEL_SERVICE_NAME       = "nyaysarathi"
+    OTEL_SERVICE_NAME       = "grievanceflow"
     OTEL_EXPORTER_OTLP_ENDPOINT = var.otel_collector_endpoint
     OTEL_TRACES_EXPORTER    = "otlp"
     OTEL_METRICS_EXPORTER   = "otlp"

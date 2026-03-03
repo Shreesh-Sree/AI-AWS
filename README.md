@@ -1,12 +1,12 @@
-# NyaySarathi
+# GrievanceFlow
 
-NyaySarathi is a production-oriented, AWS-native grievance intelligence platform designed for high-scale public-service workflows. It supports multilingual voice/text intake, AI-powered triage, semantic de-duplication, policy-grounded auto-resolution, human-in-the-loop adjudication, hotspot analytics, and enterprise security controls.
+GrievanceFlow is a production-oriented, AWS-native grievance intelligence platform designed for high-scale public-service workflows. It supports multilingual voice/text intake, AI-powered triage, semantic de-duplication, policy-grounded auto-resolution, human-in-the-loop adjudication, hotspot analytics, and enterprise security controls.
 
 ---
 
 ## 1) What This Project Solves
 
-Traditional grievance systems are highly manual and reactive. NyaySarathi adds an intelligence layer that:
+Traditional grievance systems are highly manual and reactive. GrievanceFlow adds an intelligence layer that:
 
 - accepts citizen complaints from WhatsApp and web channels;
 - converts vernacular voice/text into structured grievance signals;
@@ -80,7 +80,7 @@ Key detailed docs:
 
 ## 5) Security Model
 
-NyaySarathi follows zero-trust and defense-in-depth principles:
+GrievanceFlow follows zero-trust and defense-in-depth principles:
 
 - **Least privilege IAM**: dedicated Lambda role per service in `infra/terraform/iam_lambda.tf`.
 - **Secrets management**: webhook signing secrets in AWS Secrets Manager.

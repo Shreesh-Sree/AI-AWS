@@ -4,7 +4,7 @@ provider "aws" {
   default_tags {
     tags = merge(
       {
-        Project     = "NyaySarathi"
+        Project     = "GrievanceFlow"
         Environment = var.environment
         ManagedBy   = "Terraform"
       },
@@ -20,7 +20,7 @@ provider "aws" {
   default_tags {
     tags = merge(
       {
-        Project     = "NyaySarathi"
+        Project     = "GrievanceFlow"
         Environment = var.environment
         ManagedBy   = "Terraform"
         RegionRole  = "dr"

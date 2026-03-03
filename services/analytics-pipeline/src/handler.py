@@ -74,7 +74,7 @@ def _publish_alerts(topic_arn: str, hotspots: List[Dict[str, Any]]) -> None:
         return
     _sns_client().publish(
         TopicArn=topic_arn,
-        Subject="NyaySarathi Hotspot Alert",
+        Subject="GrievanceFlow Hotspot Alert",
         Message=json.dumps({"hotspots": hotspots}),
     )
 

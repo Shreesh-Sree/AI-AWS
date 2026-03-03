@@ -1,4 +1,4 @@
-# NyaySarathi Operations Runbook
+# GrievanceFlow Operations Runbook
 
 This runbook is for on-call engineers and operations leads handling production incidents, degraded service, and recovery events.
 

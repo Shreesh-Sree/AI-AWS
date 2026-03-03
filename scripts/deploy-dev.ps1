@@ -4,7 +4,7 @@ param(
 
 $ErrorActionPreference = "Stop"
 
-Write-Host "Deploying NyaySarathi dev infrastructure..."
+Write-Host "Deploying GrievanceFlow dev infrastructure..."
 
 Push-Location "infra/terraform"
 try {

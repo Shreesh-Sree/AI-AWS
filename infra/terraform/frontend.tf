@@ -22,7 +22,7 @@ resource "aws_s3_bucket_public_access_block" "dashboard" {
 
 resource "aws_cloudfront_origin_access_control" "dashboard" {
   name                              = "${local.prefix}-dashboard-oac"
-  description                       = "OAC for NyaySarathi dashboard static assets"
+  description                       = "OAC for GrievanceFlow dashboard static assets"
   origin_access_control_origin_type = "s3"
   signing_behavior                  = "always"
   signing_protocol                  = "sigv4"

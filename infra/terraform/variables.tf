@@ -16,7 +16,7 @@ variable "environment" {
 variable "project_name" {
   description = "Project name prefix."
   type        = string
-  default     = "nyaysarathi"
+  default     = "grievanceflow"
 }
 
 variable "kms_deletion_window_days" {

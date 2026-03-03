@@ -2,7 +2,7 @@
 
 ## Objective
 
-Constrain NyaySarathi responses to verified civic and scheme guidance only.
+Constrain GrievanceFlow responses to verified civic and scheme guidance only.
 
 ## Guardrail policy
 

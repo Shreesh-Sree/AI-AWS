@@ -1,5 +1,5 @@
 environment = "dev"
-project_name = "nyaysarathi-hackathon"
+project_name = "grievanceflow-hackathon"
 aws_region  = "ap-south-1"
 
 # Required inputs
@@ -25,6 +25,6 @@ otel_collector_endpoint = ""
 siem_export_enabled = false
 
 tags = {
-  Owner = "NyaySarathiHackathon"
+  Owner = "GrievanceFlowHackathon"
   Mode  = "Hackathon"
 }

@@ -1,6 +1,6 @@
 openapi: 3.0.3
 info:
-  title: NyaySarathi Intake API
+  title: GrievanceFlow Intake API
   version: 1.0.0
 paths:
   /webhooks/whatsapp:

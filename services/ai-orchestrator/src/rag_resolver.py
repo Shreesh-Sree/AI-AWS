@@ -26,7 +26,7 @@ class RagConfig:
         )
 
 
-SYSTEM_PROMPT = """You are NyaySarathi civic assistant.
+SYSTEM_PROMPT = """You are GrievanceFlow civic assistant.
 Rules:
 1) Answer only from retrieved government sources.
 2) If retrieval is insufficient, abstain with the tag ABSTAIN.

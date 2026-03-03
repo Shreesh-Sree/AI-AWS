@@ -3,7 +3,7 @@ locals {
 }
 
 resource "aws_kms_key" "platform" {
-  description             = "KMS key for NyaySarathi data encryption"
+  description             = "KMS key for GrievanceFlow data encryption"
   deletion_window_in_days = var.kms_deletion_window_days
   enable_key_rotation     = true
 }

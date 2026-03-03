@@ -1,6 +1,6 @@
-# NyaySarathi Hackathon Build Guide (48 Hours, <$50 Target)
+# GrievanceFlow Hackathon Build Guide (48 Hours, <$50 Target)
 
-This guide is a focused build and operation handbook for running NyaySarathi in hackathon mode with strict cost controls and fast demo reliability.
+This guide is a focused build and operation handbook for running GrievanceFlow in hackathon mode with strict cost controls and fast demo reliability.
 
 ## 1) Goal
 

@@ -16,5 +16,5 @@ otel_collector_endpoint = ""
 siem_export_enabled = false
 
 tags = {
-  Owner = "NyaySarathiTeam"
+  Owner = "GrievanceFlowTeam"
 }
