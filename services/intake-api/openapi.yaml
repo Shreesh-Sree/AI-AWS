@@ -1,0 +1,33 @@
+openapi: 3.0.3
+info:
+  title: NyaySarathi Intake API
+  version: 1.0.0
+paths:
+  /webhooks/whatsapp:
+    post:
+      summary: Receive WhatsApp webhook events
+      responses:
+        "202":
+          description: Intake accepted
+  /pwa/intake:
+    post:
+      summary: Receive PWA grievance intake
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              required: [userId]
+              properties:
+                userId:
+                  type: string
+                language:
+                  type: string
+                text:
+                  type: string
+                audioUrl:
+                  type: string
+      responses:
+        "202":
+          description: Intake accepted

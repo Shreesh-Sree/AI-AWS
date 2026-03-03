@@ -1,0 +1,41 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+
+# Node
+node_modules/
+apps/admin-dashboard/node_modules/
+apps/admin-dashboard/dist/
+
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfplan
+crash.log
+terraform.tfvars
+*.auto.tfvars
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+infra/terraform/*.zip
+infra/terraform/.terraform/
+
+# Local environment and secrets
+.env
+.env.*
+!.env.backend.example
+!apps/admin-dashboard/.env.example
+
+# IDE/OS
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Local logs
+*.log

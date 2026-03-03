@@ -1,0 +1,23 @@
+{
+  "periodStart": "2026-03-01",
+  "periodEnd": "2026-03-31",
+  "pilot": {
+    "state": "TamilNadu",
+    "departments": [
+      "ElectricityBoard",
+      "PublicDistributionSystem"
+    ]
+  },
+  "kpis": {
+    "tier1AutoResolutionRate": 0.0,
+    "tier2MedianHandlingMinutes": 0.0,
+    "slaBreachRate": 0.0,
+    "textAckP95Seconds": 0.0,
+    "voiceAckP95Seconds": 0.0,
+    "citationCoverage": 0.0,
+    "hallucinationIncidentRate": 0.0,
+    "duplicateMergePrecision": 0.0,
+    "wrongRoutingRate": 0.0
+  },
+  "notes": []
+}
